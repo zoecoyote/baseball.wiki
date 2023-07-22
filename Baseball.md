@@ -15,3 +15,8 @@ The mlbgames table is described in sql with the mlbgames.sql file imported into 
 ### parse_day.pl filename
 This perl script is called by get_gameids.sh to generate mlbgames.csv representing new data for the mlbgames table in the sqlite current year database, current.db.
 
+### datemap table
+The datemap table is described by the uploaded datemap.sql file. It maps a date identifier to an index used by other scripts. The gameids.sh script updates the datemap table with current day.
+### mlbgames table
+This table contains a complete list of every game each day with a unique mlb.com identifier and other info. All scripts depend on mlbgames being complete so they know when other sources are missing data. It is described by the uploaded mlbgames.sql file.
+
